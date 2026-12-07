@@ -1,0 +1,242 @@
+
+\documentclass[12pt,a4paper]{article}
+
+% PAQUETES
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{hyperref}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{setspace}
+\usepackage{longtable}
+
+% CONFIGURACIÓN
+\geometry{left=3cm,right=2.5cm,top=2.5cm,bottom=2.5cm}
+\onehalfspacing
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue}
+
+\lstset{
+    basicstyle=\ttfamily\small,
+    breaklines=true,
+    frame=single,
+    numbers=left,
+    numberstyle=\tiny,
+    keywordstyle=\color{blue},
+    commentstyle=\color{green!50!black}
+}
+
+\begin{document}
+
+% PORTADA
+\begin{titlepage}
+\centering
+
+{\Large UNIVERSIDAD \par}
+\vspace{0.5cm}
+{\large CARRERA DE INGENIERÍA DE SISTEMAS \par}
+
+\vspace{2cm}
+
+{\Huge \textbf{INFORME FINAL} \par}
+\vspace{0.5cm}
+{\LARGE ACTIVIDAD 20 \par}
+
+\vspace{1.5cm}
+
+{\Large \textbf{SISTEMA DE GESTIÓN DE TAREAS} \par}
+
+\vspace{2cm}
+
+\begin{flushleft}
+\textbf{Estudiante:} Angely Miranda Cabrera\\[0.4cm]
+\textbf{Asignatura:} Actualización Tecnológica\\[0.4cm]
+\textbf{Código:} SIS-2420\\[0.4cm]
+\textbf{Docente:}  Ing. Erwin Saul Serrudo Condori\\[0.4cm]
+\textbf{Fecha:} Diciembre de 2026
+\end{flushleft}
+
+\vfill
+{\large Bolivia -- 2026}
+
+\end{titlepage}
+
+% ÍNDICE
+\tableofcontents
+\newpage
+
+\section{Introducción}
+
+El presente proyecto consiste en el desarrollo de un Sistema de Gestión de Tareas utilizando el lenguaje de programación Python. Su finalidad es facilitar la organización de actividades mediante un menú interactivo que permite registrar, visualizar, completar y eliminar tareas.
+
+Para el desarrollo se utilizaron herramientas tecnológicas como Git, GitHub, Google Colab, Markdown, PlantUML y LaTeX, aplicando conocimientos de programación y gestión de proyectos.
+
+\section{Objetivos}
+
+\subsection{Objetivo general}
+
+Desarrollar un sistema sencillo de gestión de tareas utilizando Python y herramientas de control de versiones y documentación.
+
+\subsection{Objetivos específicos}
+
+\begin{itemize}
+    \item Implementar un menú interactivo en Python.
+    \item Permitir el registro, consulta, actualización y eliminación de tareas.
+    \item Almacenar información mediante archivos de texto.
+    \item Elaborar un diagrama UML del sistema.
+    \item Documentar el proyecto mediante Markdown.
+    \item Utilizar GitHub para administrar los cambios del proyecto.
+\end{itemize}
+
+\section{Descripción del sistema}
+
+El Sistema de Gestión de Tareas es una aplicación desarrollada en Python que permite administrar actividades de manera sencilla.
+
+\subsection{Funcionalidades principales}
+
+\begin{enumerate}
+    \item Registrar tareas nuevas.
+    \item Mostrar las tareas registradas.
+    \item Marcar tareas como completadas.
+    \item Eliminar tareas.
+    \item Guardar los registros en un archivo de texto.
+    \item Salir del programa.
+\end{enumerate}
+
+\subsection{Tecnologías utilizadas}
+
+\begin{longtable}{|p{4cm}|p{9cm}|}
+\hline
+\textbf{Tecnología} & \textbf{Aplicación} \\
+\hline
+Python & Desarrollo del programa. \\
+\hline
+Google Colab & Escritura y ejecución del código. \\
+\hline
+Git & Control de versiones. \\
+\hline
+GitHub & Almacenamiento y gestión del repositorio. \\
+\hline
+Markdown & Elaboración de documentación. \\
+\hline
+PlantUML & Elaboración del diagrama UML. \\
+\hline
+LaTeX & Elaboración del informe final. \\
+\hline
+\end{longtable}
+
+\section{Diagrama UML}
+
+Para representar las funcionalidades del sistema se elaboró un diagrama de casos de uso, en el cual se identifica al usuario y las operaciones que puede realizar.
+
+\begin{figure}[H]
+\centering
+\IfFileExists{imagenes/diagrama.png}{
+    \includegraphics[width=0.9\textwidth]{imagenes/diagrama.png}
+}{
+    \fbox{\parbox{0.8\textwidth}{\centering
+    Insertar aquí la imagen diagrama.png}}
+}
+\caption{Diagrama de casos de uso del Sistema de Gestión de Tareas}
+\label{fig:uml}
+\end{figure}
+
+\section{Desarrollo del programa}
+
+El programa fue desarrollado utilizando Python. Se emplearon variables, funciones, estructuras condicionales, ciclos, listas, diccionarios y manejo de archivos.
+
+\subsection{Funciones implementadas}
+
+\begin{itemize}
+    \item \texttt{agregar\_tarea()}: registra una nueva tarea.
+    \item \texttt{mostrar\_tareas()}: muestra las tareas almacenadas.
+    \item \texttt{completar\_tarea()}: cambia el estado de una tarea.
+    \item \texttt{eliminar\_tarea()}: elimina una tarea seleccionada.
+    \item \texttt{guardar\_tareas()}: almacena los datos.
+    \item \texttt{cargar\_tareas()}: recupera los registros.
+    \item \texttt{menu()}: administra las opciones del programa.
+\end{itemize}
+
+\subsection{Código principal}
+
+El código fuente completo se encuentra en el archivo \texttt{main.py} del repositorio GitHub y en el cuaderno de Google Colab.
+
+\section{Gestión del proyecto con GitHub}
+
+Se creó un repositorio denominado Sistema de Gestión de Tareas para organizar los archivos y controlar los cambios realizados durante el desarrollo.
+
+\subsection{Elementos de gestión}
+
+\begin{itemize}
+    \item Repositorio para almacenar el proyecto.
+    \item Issues para registrar las actividades.
+    \item Milestone denominado Actividad 20.
+    \item Tablero Kanban para organizar el trabajo.
+    \item Ramas para separar los cambios.
+    \item Pull Requests para revisar e integrar modificaciones.
+    \item Commits para registrar los avances.
+\end{itemize}
+
+\subsection{Repositorio}
+
+\url{https://github.com/angelymiranda-ctrl/sistema-gestion-tareas}
+
+\section{Documentación}
+
+Se elaboró un archivo README.md con la descripción, objetivos, funcionalidades, tecnologías e instrucciones de ejecución.
+
+También se desarrolló un manual de usuario para explicar el funcionamiento del sistema y las opciones disponibles.
+
+\section{Resultados}
+
+Como resultado se obtuvo un programa funcional que permite administrar tareas mediante un menú interactivo.
+
+Se implementaron las operaciones principales y el almacenamiento de información en un archivo de texto. Además, se elaboró el diagrama UML y se organizó la documentación del proyecto.
+
+\section{Conclusiones}
+
+El desarrollo de esta actividad permitió aplicar conocimientos de programación en Python y utilizar herramientas de gestión de proyectos como Git y GitHub.
+
+Se logró construir un sistema básico de gestión de tareas, comprendiendo la importancia de organizar el código, documentar el funcionamiento y controlar los cambios mediante ramas y Pull Requests.
+
+Asimismo, la elaboración del diagrama UML facilitó la representación de las funcionalidades del sistema.
+
+\section{Bibliografía}
+
+\begin{itemize}
+    \item Python Software Foundation. Documentación oficial de Python. \url{https://docs.python.org/3/}
+    \item GitHub Docs. Documentación oficial de GitHub. \url{https://docs.github.com/}
+    \item Overleaf. Documentación de LaTeX. \url{https://www.overleaf.com/learn}
+    \item PlantUML. Documentación oficial. \url{https://plantuml.com/}
+\end{itemize}
+
+\section{Anexos}
+
+\subsection{Enlace al repositorio}
+
+\url{https://github.com/angelymiranda-ctrl/sistema-gestion-tareas}
+
+
+\subsection{Enlace a Google Colab}
+
+El programa fue desarrollado y ejecutado en Google Colab.
+
+\textbf{Enlace al cuaderno:}
+
+\url{https://colab.research.google.com/drive/1KangRGP_QQnpoVVyKou5IDXf4Ipl9zKs?usp=sharing}
+
+\subsection{Archivos del proyecto}
+
+\begin{itemize}
+    \item \texttt{main.py}
+    \item \texttt{Sistema\_Gestion\_Tareas.ipynb}
+    \item \texttt{README.md}
+    \item \texttt{docs/manual-usuario.md}
+    \item \texttt{diagramas/diagrama.puml}
+    \item \texttt{diagramas/diagrama.png}
+\end{itemize}
+
+\end{document}
