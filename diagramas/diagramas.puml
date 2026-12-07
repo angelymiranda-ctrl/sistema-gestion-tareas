@@ -1,0 +1,23 @@
+@startuml
+left to right direction
+
+actor Usuario
+
+rectangle "Sistema de Gestion de Tareas" {
+    usecase "Registrar tarea" as UC1
+    usecase "Mostrar tareas" as UC2
+    usecase "Completar tarea" as UC3
+    usecase "Eliminar tarea" as UC4
+    usecase "Guardar tareas" as UC5
+}
+
+Usuario --> UC1
+Usuario --> UC2
+Usuario --> UC3
+Usuario --> UC4
+
+UC1 ..> UC5 : <<include>>
+UC3 ..> UC5 : <<include>>
+UC4 ..> UC5 : <<include>>
+
+@enduml
